@@ -19,9 +19,9 @@ Copia este bloque al principio de tu `README.md` para que la rama quede en la es
 
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KamiKeys/sakura-readme/main/assets/sakura-zen-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KamiKeys/sakura-readme/main/assets/sakura-zen-light.svg">
-  <img align="right" width="180" alt="Pétalos de sakura cayendo" src="https://raw.githubusercontent.com/KamiKeys/sakura-readme/main/assets/sakura-zen-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ren-mura/sakura-readme/main/assets/sakura-zen-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ren-mura/sakura-readme/main/assets/sakura-zen-light.svg">
+  <img align="right" width="180" alt="Pétalos de sakura cayendo" src="https://raw.githubusercontent.com/ren-mura/sakura-readme/main/assets/sakura-zen-dark.svg">
 </picture>
 ```
 
@@ -47,4 +47,4 @@ Todas las siluetas de pétalos, degradados, velocidades y temas están definidos
 
 ## Licencia
 
-Distribuido bajo la [Licencia MIT](./LICENSE) — libre de usar, modificar y compartir manteniendo la autoría de **Javier Amado ([@KamiKeys](https://github.com/KamiKeys))**.
+Distribuido bajo la [Licencia MIT](./LICENSE) — libre de usar, modificar y compartir manteniendo la autoría de **Javier Amado ([@ren-mura](https://github.com/ren-mura))**.
